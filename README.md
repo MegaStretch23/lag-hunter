@@ -88,6 +88,6 @@ python -m unittest discover -s tests
 
 ## Also by the author
 
-If you need data pipelines rather than a lag tool, I run pay-per-event tools on Apify, for example the [SEC Form 4 insider cluster scanner](https://apify.com/johnveds15/sec-form4-insider-clusters): $0.0004 per Form 4 filing parsed and $0.02 per insider cluster detected (prices read from the Apify API on 2026-11-13). Source-code packs are on [Gumroad](https://vedovino.gumroad.com/l/xrrtln), for example the Browser Frame-Interpolation and Upscaling Toolkit (source code), $9. Neither is related to lag-hunter; there is no paid version of it.
+If you need data pipelines rather than a lag tool, I run pay-per-event tools on Apify, for example the [SEC Form 4 insider cluster scanner](https://apify.com/johnveds15/sec-form4-insider-clusters): $0.0004 per Form 4 filing parsed and $0.02 per insider cluster detected (prices read from the Apify API on 2026-11-13). Source-code packs are on [Gumroad](https://vedovino.gumroad.com/l/xrrtln?utm_source=github&utm_medium=readme&utm_campaign=lag-hunter), for example the Browser Frame-Interpolation and Upscaling Toolkit (source code), $9. Neither is related to lag-hunter; there is no paid version of it.
 
 MIT licensed.
